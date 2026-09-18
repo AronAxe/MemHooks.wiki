@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "files": {
+    "Agent-Maintenance.md": "08bd38ca0350c53a34c118337b987e09eff984c5637de9cae40ec4a810b84542",
+    "Architecture.md": "5c2517a58b6eefe30da1ca42597eb98a655037e63894b2dbc32c31e3703179fc",
+    "CLI-Cookbook.md": "49a997386927dcbffd949cf3b5acc3cbff4a26933fdb509f2692f60da97c7735",
+    "FAQ-and-Troubleshooting.md": "1d0d1319bfdb1fdee4453a428b63ff4f76109cc0ac6cfa7841cceb69b93eccb2",
+    "Getting-Started.md": "28525e511af3ae7c6a6855c33bfe2c2a9d7cedf060db5ea26a77ad6dc7897997",
+    "Hermes-Integration.md": "fc49195a49295fb3ce1604ba4f2167f4c04de39d599613edbd917635fabbdc57",
+    "Home.md": "97a1dcc623a1d9a48e8bbf3b2b024b4603be61f608a35c4a9a4b8184c913cf76",
+    "How-MemHooks-Works.md": "eec3c8a7dcccd7bcd77626628e385f279402072d75f509e70d40b4a9250a66fe",
+    "Inheritance-and-Scoping.md": "db61c4b7475383b5455b2dc6ec0586593b3e5f323b714ac044663c51eda42be3",
+    "MEMHOOKS-File-Reference.md": "602b5fbaa6dcfd8f0dcc8ce0ee1992603cb2f853dd2aff62f86c197547731023",
+    "Memory-Backends.md": "c1f2e95a1e9ea32f098a977bbbb46efc46cd495bb12ae285784aa353829871a1",
+    "Release-0.6.0.md": "bd3561ce51a7587ad7ec44a45709cc7947b5b79b3ae553fae99533e0dc85172e",
+    "Security-Model.md": "4d1c45d9d22210f436b1cc9db2869ef880fb0dffccf6c9666466b5a3024a23ec",
+    "Weighted-Retrieval-and-Roles.md": "728c41a0a734b65b9b7dc1110d9a5b053ec81d9a9239eddca265ecd39b00dd1e",
+    "Why-MemHooks.md": "9315c4449e3f033e5bac3a870b0d6569ec7b82526d847ba0b0c756d972ef6699",
+    "_Footer.md": "ccae298180e4118fbaebe8c546c14d31fbf051ec512680c257068f7c482573b3",
+    "_Sidebar.md": "25f565f718751d63764a0333e431c113a41f5b690e7d2a845c4ded508bc90faa"
+  }
+}
